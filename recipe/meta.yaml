@@ -3,7 +3,7 @@
 
 package:
   name: r-geomapdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bd7df8c561bf7fd9c9ce0ccdb53acdce6cd8f4072b7c28cdb5f1403235c7e0ba
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
